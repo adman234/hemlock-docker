@@ -1,7 +1,7 @@
 # Pinned to the era of the Mist code (diffusers 0.25 API). Torch is installed separately in the Dockerfile
 # from the cu128 index, because Blackwell (RTX 50xx) cards need it.
 numpy==1.26.4
-diffusers==0.25.1
+diffusers==0.38.0
 transformers==4.36.2
 huggingface_hub==0.25.2
 accelerate==0.25.0
