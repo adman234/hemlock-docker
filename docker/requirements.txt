@@ -6,7 +6,7 @@
 # Every version is exact (matching the base image built on 2026-10-23) so a rebuild installs the same set.
 numpy==1.26.4
 diffusers==0.25.1
-transformers==4.36.2
+transformers==5.10.1
 huggingface_hub==0.25.2
 accelerate==0.25.0
 safetensors==0.4.5
